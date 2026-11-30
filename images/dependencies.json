@@ -68,7 +68,8 @@
     "docker-python",
     "docker-netbox",
     "docker-radarr",
-    "docker-prowlarr"
+    "docker-prowlarr",
+    "docker-k8s-init"
   ],
   "distroless:tini": [
     "docker-php-fpm",
