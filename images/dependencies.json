@@ -61,7 +61,8 @@
     "docker-loki",
     "docker-radicale",
     "docker-opentelemetry-collector",
-    "docker-graylog"
+    "docker-graylog",
+    "docker-minio-trace"
   ],
   "alpine": [
     "docker-vernemq",
