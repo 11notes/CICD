@@ -38,7 +38,8 @@
     "docker-util",
     "docker-radarr",
     "docker-prowlarr",
-    "docker-mongodb"
+    "docker-mongodb",
+    "docker-lidarr"
   ],
   "distroless:localhealth": [
     "docker-qbittorrent",
@@ -62,7 +63,8 @@
     "docker-radicale",
     "docker-opentelemetry-collector",
     "docker-graylog",
-    "docker-minio-trace"
+    "docker-minio-trace",
+    "docker-lidarr"
   ],
   "alpine": [
     "docker-vernemq",
@@ -70,7 +72,8 @@
     "docker-netbox",
     "docker-radarr",
     "docker-prowlarr",
-    "docker-k8s-init"
+    "docker-k8s-init",
+    "docker-lidarr"
   ],
   "distroless:tini": [
     "docker-php-fpm",
