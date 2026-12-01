@@ -84,5 +84,8 @@
   "dotnet:10": [
     "docker-radarr",
     "docker-prowlarr"
+  ],
+  "dotnet:9": [
+    "docker-lidarr"
   ]
 }
