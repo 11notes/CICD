@@ -40,7 +40,8 @@
     "docker-radarr",
     "docker-prowlarr",
     "docker-mongodb",
-    "docker-lidarr"
+    "docker-lidarr",
+    "docker-debian"
   ],
   "distroless:localhealth": [
     "docker-qbittorrent",
@@ -81,7 +82,8 @@
     "docker-php-fpm",
     "docker-joplin",
     "docker-alpine",
-    "docker-mongodb"
+    "docker-mongodb",
+    "docker-debian"
   ],
   "dotnet:10": [
     "docker-radarr",
