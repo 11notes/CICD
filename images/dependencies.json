@@ -22,7 +22,8 @@
     "docker-radicale",
     "docker-opentelemetry-collector",
     "docker-mongodb",
-    "docker-graylog"
+    "docker-graylog",
+    "docker-netbird-exit-node"
   ],
   "python": [
     "docker-medikeep",
@@ -73,7 +74,8 @@
     "docker-radarr",
     "docker-prowlarr",
     "docker-k8s-init",
-    "docker-lidarr"
+    "docker-lidarr",
+    "docker-netbird-exit-node"
   ],
   "distroless:tini": [
     "docker-php-fpm",
