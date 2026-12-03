@@ -23,7 +23,8 @@
     "docker-opentelemetry-collector",
     "docker-mongodb",
     "docker-graylog",
-    "docker-netbird-exit-node"
+    "docker-netbird-exit-node",
+    "docker-rallly"
   ],
   "python": [
     "docker-medikeep",
@@ -67,7 +68,8 @@
     "docker-graylog",
     "docker-minio-trace",
     "docker-lidarr",
-    "docker-plex"
+    "docker-plex",
+    "docker-rallly"
   ],
   "alpine": [
     "docker-vernemq",
