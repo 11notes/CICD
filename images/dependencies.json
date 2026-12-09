@@ -79,7 +79,8 @@
     "docker-prowlarr",
     "docker-k8s-init",
     "docker-lidarr",
-    "docker-netbird-exit-node"
+    "docker-netbird-exit-node",
+    "docker-dotnetsdk"
   ],
   "distroless:tini": [
     "docker-php-fpm",
