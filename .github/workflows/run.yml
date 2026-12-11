@@ -137,6 +137,20 @@ jobs:
                   }
                 },
               };
+              codeberg = {
+                libtasn1:{
+                  repo:"libtasn1/libtasn1",
+                  match:(json) => {
+                    for(const tag of json){
+                      if(tag?.name && `${tag.name}`.match(/^v[0-9]{1,3}.[0-9]{1,3}.[0-9]{1,3}$/ig)){
+                        return(tag.name);
+                      }
+                    }
+                    return(false);
+                  },
+                  replace:/v/ig
+                },
+              }
 
               constructor(){}
 
@@ -171,7 +185,20 @@ jobs:
                           if(j && Array.isArray(j) && j.length > 0){
                             const found = this.github[app].match(j);
                             if(found){
-                              this.#setVersion(app, found, this.github[app]?.semver);
+                              this.#setVersion(app, found.replace(this.github[app].replace, ""), this.github[app]?.semver);
+                              break;
+                            }
+                          }
+                        }
+                      break;
+
+                      case "libtasn1":
+                        for(let i=1; i<=10; i++){
+                          j = await this.#fetchJson(`curl -fsSL https://codeberg.org/api/v1/repos/${this.codeberg[app].repo}/tags?limit=50`);
+                          if(j && Array.isArray(j) && j.length > 0){
+                            const found = this.codeberg[app].match(j);
+                            if(found){
+                              this.#setVersion(app, found.replace(this.codeberg[app].replace, ""), this.codeberg[app]?.semver);
                               break;
                             }
                           }
