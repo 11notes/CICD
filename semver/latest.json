@@ -20,5 +20,5 @@
   "boost": "1.93.0",
   "vuetorrent": "2.38.0",
   "gnutls": "3.8.14",
-  "libtasn1": "4.20.0"
+  "libtasn1": "4.21.0"
 }
