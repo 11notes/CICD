@@ -19,5 +19,5 @@
   "libtorrent": "2.1.3",
   "boost": "1.93.0",
   "vuetorrent": "2.38.0",
-  "gnutls": "3.0.0"
+  "gnutls": "3.8.14"
 }
