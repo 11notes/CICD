@@ -194,7 +194,7 @@ jobs:
 
                       case "libtasn1":
                         for(let i=1; i<=10; i++){
-                          j = await this.#fetchJson(`curl -fsSL https://codeberg.org/api/v1/repos/${this.codeberg[app].repo}/tags?limit=50`);
+                          j = await this.#fetchJson(`https://codeberg.org/api/v1/repos/${this.codeberg[app].repo}/tags?page=${i}&limit=50`);
                           if(j && Array.isArray(j) && j.length > 0){
                             const found = this.codeberg[app].match(j);
                             if(found){
