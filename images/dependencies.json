@@ -24,7 +24,8 @@
     "docker-mongodb",
     "docker-graylog",
     "docker-netbird-exit-node",
-    "docker-rallly"
+    "docker-rallly",
+    "docker-joplin"
   ],
   "python": [
     "docker-medikeep",
