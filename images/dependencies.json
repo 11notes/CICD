@@ -25,7 +25,8 @@
     "docker-graylog",
     "docker-netbird-exit-node",
     "docker-rallly",
-    "docker-joplin"
+    "docker-joplin",
+    "docker-openbao"
   ],
   "python": [
     "docker-medikeep",
@@ -70,7 +71,8 @@
     "docker-minio-trace",
     "docker-lidarr",
     "docker-plex",
-    "docker-rallly"
+    "docker-rallly",
+    "docker-openbao"
   ],
   "alpine": [
     "docker-vernemq",
