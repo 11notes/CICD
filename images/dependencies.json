@@ -72,7 +72,8 @@
     "docker-lidarr",
     "docker-plex",
     "docker-rallly",
-    "docker-openbao"
+    "docker-openbao",
+    "docker-uosserver"
   ],
   "alpine": [
     "docker-vernemq",
